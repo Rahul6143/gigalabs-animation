@@ -415,7 +415,8 @@ gigalabsButton: {
   marioVideo: {
     position: "absolute",
     top: "calc(100% + 8px)",
-    left: "85%",
+    left: "50%",
+    top: "50%",
     transform: "translateX(-50%)",
     height: "100px",
     width: "auto",
